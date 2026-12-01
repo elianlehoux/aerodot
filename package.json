@@ -22,7 +22,7 @@
     "@animateicons/vanilla": "^0.2.0",
     "@sentry/astro": "^11.11.0",
     "pdfjs-dist": "^6.5.438",
-    "posthog-js": "^1.435.6"
+    "posthog-js": "^1.455.4"
   },
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.4",
