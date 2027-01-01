@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@animateicons/vanilla':
-        specifier: ^0.2.0
-        version: 0.2.0
+        specifier: ^0.2.1
+        version: 0.2.1
       '@sentry/astro':
         specifier: ^11.11.0
         version: 11.11.0(astro@6.4.8(@types/node@24.19.1)(rollup@4.63.5))(rollup@4.63.5)
@@ -30,8 +30,8 @@ importers:
 
 packages:
 
-  '@animateicons/vanilla@0.2.0':
-    resolution: {integrity: sha512-kkiuijLYjj11c80WR+AI7h+Az/o0aYHOseUKZay6eGRMPqOOv38zp0bFfMPnhEBa3fv7yIIWfxc7ot2YzikqDQ==}
+  '@animateicons/vanilla@0.2.1':
+    resolution: {integrity: sha512-JDU9NYHXHYIntR6Dh5FusKlH53+yN7ondJhw2UovPtEzKhpENIGrRw8ixq9RFCxTaUh3H8dSBvWeh+JCLo8/3Q==}
     engines: {node: '>=18.17.0'}
 
   '@astrojs/compiler@4.0.0':
@@ -1850,7 +1850,7 @@ packages:
 
 snapshots:
 
-  '@animateicons/vanilla@0.2.0': {}
+  '@animateicons/vanilla@0.2.1': {}
 
   '@astrojs/compiler@4.0.0': {}
 
